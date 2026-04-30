@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MCQ Quiz Battle</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>MCQ Quiz Battle</h1>
+        <p class="subtle">Single-room, real-time quiz (Socket.IO)</p>
+      </header>
+
+      <section class="card" id="connectCard">
+        <h2>Room</h2>
+        <form id="joinForm">
+          <label class="label" for="displayName">Display name</label>
+          <div class="row">
+            <input
+              id="displayName"
+              name="displayName"
+              placeholder="e.g. Adarsha"
+              autocomplete="nickname"
+              maxlength="20"
+              required
+            />
+            <button type="button" id="createBtn">Create room</button>
+          </div>
+        </form>
+        <div class="row">
+          <label class="label" for="roomCodeInput">Room code</label>
+          <input id="roomCodeInput" name="roomCode" placeholder="e.g. A1B2C3" maxlength="6" />
+          <button type="button" id="joinBtn">Join room</button>
+        </div>
+        <div class="row">
+          <label class="label" for="roundsInput">Rounds</label>
+          <input id="roundsInput" name="rounds" type="number" min="1" max="20" value="5" />
+          <label class="label" for="difficultySelect">Difficulty</label>
+          <select id="difficultySelect" name="difficulty">
+            <option value="all" selected>All</option>
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+          </select>
+          <label class="label" for="autoStartSelect">Auto start</label>
+          <select id="autoStartSelect" name="autoStart">
+            <option value="manual" selected>Manual</option>
+            <option value="1m">1 min</option>
+            <option value="2m">2 min</option>
+          </select>
+          <button type="button" id="startBtn" disabled>Start game</button>
+        </div>
+        <p class="subtle" id="roomStatus">No room yet</p>
+        <p class="subtle" id="connectionStatus">Not connected</p>
+      </section>
+
+      <section class="card" id="stateCard">
+        <h2 id="screenTitle">Lobby</h2>
+        <div class="grid">
+          <div>
+            <h3>Players</h3>
+            <ol id="playersList" class="list"></ol>
+          </div>
+          <div>
+            <h3>Leaderboard</h3>
+            <ol id="leaderboardList" class="list"></ol>
+          </div>
+        </div>
+        <div id="questionBox" class="question hidden">
+          <div class="questionTop">
+            <div class="pill" id="roundPill">Round</div>
+            <div class="pill" id="timerPill">Time</div>
+            <button type="button" id="skipBtn" class="pillBtn hidden">Skip (0)</button>
+          </div>
+          <h3 id="questionText"></h3>
+          <div id="options" class="options"></div>
+          <p class="subtle" id="answerFeedback"></p>
+        </div>
+
+        <details class="debug">
+          <summary>Debug state</summary>
+          <pre id="statePre">{}</pre>
+        </details>
+      </section>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/app.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,73 @@
+[
+  {
+    "id": "q1",
+    "difficulty": "easy",
+    "text": "What is the zero value of int in Go?",
+    "options": ["-1", "0", "nil", "undefined"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q2",
+    "difficulty": "easy",
+    "text": "Which keyword is used to define a new type in Go?",
+    "options": ["type", "struct", "class", "define"],
+    "answerIndex": 0
+  },
+  {
+    "id": "q3",
+    "difficulty": "medium",
+    "text": "Which of these is a valid way to create a slice in Go?",
+    "options": ["s := [3]int{1,2,3}", "s := make([]int, 0)", "s := new([]int, 0)", "s := slice(int, 0)"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q4",
+    "difficulty": "medium",
+    "text": "What does the 'range' keyword do in a for loop?",
+    "options": ["Iterates over elements of array/slice/map/string/channel", "Creates a numeric range type", "Only iterates over integers", "Stops the loop early"],
+    "answerIndex": 0
+  },
+  {
+    "id": "q5",
+    "difficulty": "easy",
+    "text": "Which package is commonly used for formatted I/O (like Printf) in Go?",
+    "options": ["io", "fmt", "bufio", "log"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q6",
+    "difficulty": "easy",
+    "text": "What is the default boolean value in Go?",
+    "options": ["true", "false", "nil", "0"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q7",
+    "difficulty": "medium",
+    "text": "Which statement is true about Go interfaces?",
+    "options": ["A type must explicitly declare it implements an interface", "Interfaces can only have one method", "A type implements an interface implicitly by having its methods", "Interfaces are the same as structs"],
+    "answerIndex": 2
+  },
+  {
+    "id": "q8",
+    "difficulty": "easy",
+    "text": "What does the blank identifier '_' do in Go?",
+    "options": ["Declares a constant", "Ignores a value in assignment", "Creates an anonymous function", "Marks code as deprecated"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q9",
+    "difficulty": "hard",
+    "text": "What does 'defer' do in Go?",
+    "options": ["Runs a function immediately", "Schedules a function call to run when the surrounding function returns", "Pauses the goroutine", "Restarts a function"],
+    "answerIndex": 1
+  },
+  {
+    "id": "q10",
+    "difficulty": "medium",
+    "text": "Which is the correct way to declare a map from string to int?",
+    "options": ["var m map[string]int", "var m map(string]int", "var m map[string]int()", "var m = map[string]int[]"],
+    "answerIndex": 0
+  }
+]
+
